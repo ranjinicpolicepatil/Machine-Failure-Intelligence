@@ -74,7 +74,7 @@ Signal change point when $S_i^+ > h$ or $S_i^- > h$.
 $$AIC = 2k - 2\ln(L), \quad BIC = k\ln(n) - 2\ln(L)$$
 
 ### 5. Additive Local SHAP Attribution
-$$f(x^*) = \mathbb{E}[f(X)] + \sum_{j=1}^p \phi_j(x^*)$$
+$$f(x) = \mathbb{E}[f(X)] + \sum_{j=1}^{p} \phi_j(x)$$
 
 ---
 
